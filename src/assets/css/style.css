@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Avengero";
-  src: url("/src/assets/fonts/AvengeroDisassembledRegular-nRvd4.ttf");
+  src: url("../fonts/AvengeroDisassembledRegular-nRvd4.ttf");
 }
 
 .clik {
