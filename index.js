@@ -45,11 +45,11 @@ gameState.getClickPower = function() {
 
 
 button_stones(gameState);
+button_arm(gameState);
 music();
 background();
-handleBtnClicker(gameState);
 text();
-button_arm(gameState);
+handleBtnClicker(gameState);
 // btn(gameState,clickCounter);
 
 
